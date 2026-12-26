@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_reredirects",
+  "package": "sphinx-reredirects",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_reredirects للغة APL",
+  "description": "مكتبة sphinx_reredirects للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_reredirects.",
+  "entry": "sphinx_reredirects_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-reredirects"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_reredirects"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_reredirects"
+}
