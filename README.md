@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة sphinx_reredirects للغة APL
 
 مكتبة sphinx_reredirects للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinx_reredirects`.
